@@ -5,6 +5,13 @@ import vueParser from 'vue-eslint-parser'
 
 export default [
   { ignores: ['dist', 'node_modules', '*.config.js', '*.config.ts'] },
+  {
+    languageOptions: {
+      globals: {
+        AbortController: 'readonly',
+      },
+    },
+  },
   js.configs.recommended,
   ...(pluginVue.configs['flat/recommended'] ?? []),
   {

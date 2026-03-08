@@ -54,6 +54,12 @@
   </div>
 </template>
 
+<script lang="ts">
+export default {
+  name: 'LocationSearch',
+}
+</script>
+
 <script setup lang="ts">
 import { ref } from 'vue'
 import { SEARCH_DEBOUNCE_MS } from '../config'
@@ -78,7 +84,7 @@ let abortController: AbortController | null = null
 
 function onLocationFilter(
   val: string,
-  update: (fn: () => void) => void // eslint-disable-line no-unused-vars
+  update: (fn: () => void) => void  
 ) {
   const trimmed = val.trim()
   lastFilterVal.value = trimmed
