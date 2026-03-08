@@ -1,0 +1,10 @@
+services:
+  weather-app:
+    build:
+      context: .
+      args:
+        VITE_OPENWEATHER_API_KEY: ${VITE_OPENWEATHER_API_KEY}
+    ports:
+      - "3000:80"
+    environment:
+      - VITE_OPENWEATHER_API_KEY=${VITE_OPENWEATHER_API_KEY}
